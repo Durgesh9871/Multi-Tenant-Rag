@@ -7,6 +7,10 @@ class Settings(BaseSettings):
     environment: str = "development"
     frontend_origin: str = "http://localhost:5173"
 
+    logfire_service_name: str = "multi-tenant-rag"
+    langsmith_tracing: bool = True
+    langsmith_project: str = "multi-tenant-rag"
+
 
 
 
