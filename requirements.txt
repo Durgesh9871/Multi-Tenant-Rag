@@ -2,3 +2,5 @@ uvicorn[standard]
 fastapi
 pydantic-settings
 python-dotenv
+logfire[fastapi]
+langsmith
