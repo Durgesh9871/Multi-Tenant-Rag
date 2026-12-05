@@ -1,0 +1,157 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Python Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+nosetests.xml
+test-results/
+
+# Type Checking & Linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.dmypy.json
+.pyre/
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+service-account*.json
+
+# ==========================================
+# JUPYTER & NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==========================================
+# LLM / AI / RAG
+# ==========================================
+
+# Downloaded model weights and checkpoints
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+transformers_cache/
+
+# Embeddings and vector index data
+embeddings/
+vector_store/
+vector_db/
+chroma_db/
+qdrant_storage/
+faiss_index/
+*.faiss
+*.index
+
+# Local RAG document uploads
+uploads/
+documents/
+data/raw/
+data/processed/
+
+# ==========================================
+# DATABASES & LOCAL STORAGE
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+redis_data/
+pgdata/
+
+# ==========================================
+# LOGS & MONITORING
+# ==========================================
+logs/
+*.log
+logfire/
+langsmith/
+traces/
+*.trace
+
+# ==========================================
+# FASTAPI / BACKEND
+# ==========================================
+instance/
+staticfiles/
+media/
+tmp/
+temp/
+*.pid
+
+# ==========================================
+# DOCKER
+# ==========================================
+.docker/
+docker-data/
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# UV / PACKAGE MANAGERS
+# ==========================================
+# Keep uv.lock committed for reproducible installs.
+# Do NOT ignore uv.lock.
+
+# ==========================================
+# GIT
+# ==========================================
+*.orig
+*.rej
