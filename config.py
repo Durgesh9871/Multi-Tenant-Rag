@@ -10,6 +10,7 @@ class Settings(BaseSettings):
     logfire_service_name: str = "multi-tenant-rag"
     langsmith_tracing: bool = True
     langsmith_project: str = "multi-tenant-rag"
+    database_url: str
 
 
 
