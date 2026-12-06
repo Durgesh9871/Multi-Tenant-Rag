@@ -13,12 +13,23 @@ from sqlalchemy import (
     Text,
     UniqueConstraint,
     func,
+    Table,
+    Column,
     text,
 )
 from sqlalchemy.dialects.postgresql import UUID as PG_UUID
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db.base import Base
+
+
+auth_users = Table(
+    "users",
+    Base.metadata,
+    Column("id", PG_UUID(as_uuid=True), primary_key=True),
+    schema="auth",
+    info={"skip_autogenerate": True},
+)
 
 
 class Tenant(Base):
